@@ -1,0 +1,509 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="icon" type="image/png" href="data:image/png;base64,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">
+<link rel="apple-touch-icon" href="data:image/png;base64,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">
+<meta name="theme-color" content="#1c4f8f">
+<link rel="manifest" href="manifest.webmanifest">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Wetter">
+<title>Wettervergleich DWD und GFS</title>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.css">
+<style>
+:root{--bg:#f3f5f7;--card:#fff;--ink:#14202b;--mute:#5b6b79;--line:#dbe1e6;--dwd:#1c4f8f;--gfs:#d4731a;--warn:#b3261e}
+@media (prefers-color-scheme:dark){:root{--bg:#0f161c;--card:#18222b;--ink:#e8eef3;--mute:#93a3b1;--line:#2b3946;--dwd:#6aa6ee;--gfs:#f09a45;--warn:#ff8a80}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.45 "Avenir Next","Segoe UI",Roboto,system-ui,sans-serif;padding:max(16px,env(safe-area-inset-top)) 16px max(24px,env(safe-area-inset-bottom))}
+main{max-width:760px;margin:0 auto}
+h1{font-size:1.3rem;margin:0 0 12px;font-weight:700}
+h2{font-size:1rem;margin:0 0 10px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px;margin-bottom:14px}
+.search{display:flex;gap:8px}
+input{flex:1;min-width:0;font:inherit;padding:10px 12px;border:1px solid var(--line);border-radius:10px;background:var(--bg);color:var(--ink)}
+button{font:inherit;cursor:pointer;border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:10px;padding:10px 12px}
+button:focus-visible,input:focus-visible,a:focus-visible{outline:2px solid var(--dwd);outline-offset:2px}
+button.on{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.results{display:flex;flex-direction:column;gap:6px;margin-top:8px}
+.results button{text-align:left}
+.place{margin:10px 0 0;color:var(--mute);font-size:.9rem}
+.now{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.src{border-radius:12px;padding:12px;border:2px solid}
+.src.dwd{border-color:var(--dwd)}.src.gfs{border-color:var(--gfs)}
+.src b{display:block;font-size:.85rem}
+.src.dwd b{color:var(--dwd)}.src.gfs b{color:var(--gfs)}
+.big{font-size:2.2rem;font-weight:700;line-height:1.1;margin:4px 0}
+.sub{color:var(--mute);font-size:.88rem}
+.spread{margin-top:10px;font-size:.92rem}
+.spread strong{color:var(--warn)}
+.tabs{display:flex;gap:6px;margin-bottom:8px}
+svg{width:100%;height:auto;display:block}
+.legend{display:flex;gap:14px;font-size:.85rem;margin-top:6px}
+.dot{display:inline-block;width:10px;height:10px;border-radius:50%;margin-right:5px}
+.scroll{overflow-x:auto}
+table{border-collapse:collapse;width:100%;min-width:480px;font-size:.92rem}
+th,td{padding:8px 6px;text-align:right;border-bottom:1px solid var(--line);white-space:nowrap}
+th:first-child,td:first-child{text-align:left}
+th.d{color:var(--dwd)}th.g{color:var(--gfs)}
+td.diff{color:var(--warn);font-weight:700}
+.note{color:var(--mute);font-size:.85rem}
+a{color:var(--dwd)}
+.err{color:var(--warn)}
+.ico{width:26px;height:26px;vertical-align:middle;margin-right:4px}
+.nowico{width:48px;height:48px;vertical-align:middle;margin-right:6px}
+.w{display:flex;gap:8px;align-items:flex-start;margin-top:8px;font-size:.9rem}.w i{flex:none;width:12px;height:12px;border-radius:3px;margin-top:5px}
+#map{height:340px;border-radius:10px;background:var(--bg)}
+.rc{display:flex;flex-wrap:wrap;align-items:center;gap:10px;margin-top:10px}
+.rc input[type=range]{order:3;flex:1 1 100%;width:100%;padding:0;margin:4px 0 0;height:32px}
+#rtime{flex:1;text-align:right;font-variant-numeric:tabular-nums}
+</style>
+</head>
+<body>
+<main>
+<h1>Wettervergleich: DWD gegen GFS</h1>
+
+<div class="card">
+  <form id="f" class="search" role="search">
+    <input id="q" type="search" placeholder="Ort suchen, z. B. Hamburg" aria-label="Ort suchen" autocomplete="off">
+    <button type="submit">Suchen</button>
+    <button type="button" id="geo" title="Mein Standort" aria-label="Mein Standort">Standort</button>
+  </form>
+  <div id="res" class="results"></div>
+  <p class="place" id="place"></p>
+</div>
+
+<div id="status" class="note">Lade Daten …</div>
+<div id="app" hidden>
+  <div class="card">
+    <h2>Jetzt</h2>
+    <div class="now" id="now"></div>
+    <div class="spread" id="spread"></div>
+  </div>
+
+  <div class="card">
+    <h2>Nächste 48 Stunden</h2>
+    <div class="tabs" id="tabs"></div>
+    <svg id="chart" viewBox="0 0 640 260" role="img" aria-label="Verlauf der beiden Modelle"></svg>
+    <div class="legend"><span><i class="dot" style="background:var(--dwd)"></i>DWD (ICON)</span><span><i class="dot" style="background:var(--gfs)"></i>GFS (USA)</span></div>
+    <div id="warn"></div>
+  </div>
+
+  <div class="card">
+    <h2>DWD-Radar und Vorhersagekarten</h2>
+    <div class="tabs" id="rtabs"></div>
+    <div id="map" role="img" aria-label="Karte des Deutschen Wetterdienstes"></div>
+    <div class="rc">
+      <button type="button" id="rplay" aria-label="Abspielen oder pausieren">Pause</button>
+      <input type="range" id="rslider" min="0" max="0" value="0" aria-label="Zeitpunkt">
+      <span id="rtime">–</span>
+    </div>
+    <p class="note" id="rmsg"></p>
+    <p class="note">Radar und Modellkarten: <a href="https://www.dwd.de" target="_blank" rel="noopener">Deutscher Wetterdienst</a>, Karte: © OpenStreetMap</p>
+  </div>
+
+  <div class="card">
+    <h2>7 Tage im Vergleich</h2>
+    <div class="scroll"><table id="days"></table></div>
+    <p class="note">Rot markiert: Die Modelle weichen bei der Höchsttemperatur um mindestens 3 °C voneinander ab.</p>
+  </div>
+
+  <div class="card">
+    <h2>WetterOnline</h2>
+    <p class="note">WetterOnline stellt keine offene Datenschnittstelle bereit. Deshalb ist es hier nicht eingebunden, aber du kannst den Ort direkt dort öffnen und die Prognose gegenprüfen.</p>
+    <a id="wo" href="https://www.wetteronline.de" target="_blank" rel="noopener">Ort bei WetterOnline öffnen</a>
+  </div>
+  <p class="note">Daten: DWD-Modell ICON und US-Modell GFS über Open-Meteo.</p>
+</div>
+</main>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.js"></script>
+<script>
+const $ = id => document.getElementById(id);
+const MODELS = [{k:'icon_seamless', n:'DWD (ICON)', c:'dwd'}, {k:'gfs_seamless', n:'GFS (USA)', c:'gfs'}];
+const METRICS = {
+  temperature_2m: {label:'Temperatur', unit:'°C'},
+  precipitation: {label:'Niederschlag', unit:'mm'},
+  wind_speed_10m: {label:'Wind', unit:'km/h'},
+  cloud_cover: {label:'Bewölkung', unit:'%'}
+};
+let place = {name:'Berlin', lat:52.52, lon:13.41};
+let data = null, metric = 'temperature_2m';
+
+try { const s = JSON.parse(localStorage.getItem('wetter-ort')); if (s && s.lat) place = s; } catch(e) {}
+
+const WMO = c => c==null ? '–' : c===0 ? 'klar' : c<=2 ? 'heiter' : c===3 ? 'bedeckt' : c<=48 ? 'Nebel' : c<=57 ? 'Nieselregen' : c<=67 ? 'Regen' : c<=77 ? 'Schnee' : c<=82 ? 'Schauer' : c<=86 ? 'Schneeschauer' : 'Gewitter';
+const CLOUD = '<path d="M9 22h14a4.5 4.5 0 0 0 .5-8.97A6.5 6.5 0 0 0 11 11.8 5.1 5.1 0 0 0 9 22z" fill="#9aa9b6"/>';
+const up = n => '<g transform="translate(0,' + n + ')">' + CLOUD + '</g>';
+function icon(c, cls) {
+  let b;
+  if (c === 0) b = '<circle cx="16" cy="16" r="6" fill="#f5b301"/><path d="M16 3v4M16 25v4M3 16h4M25 16h4M7 7l3 3M22 22l3 3M25 7l-3 3M10 22l-3 3" stroke="#f5b301" stroke-width="2" stroke-linecap="round"/>';
+  else if (c <= 2) b = '<circle cx="12" cy="12" r="5.5" fill="#f5b301"/>' + up(3);
+  else if (c === 3) b = up(2);
+  else if (c <= 48) b = up(-3) + '<path d="M7 25h18M10 29h12" stroke="#9aa9b6" stroke-width="2" stroke-linecap="round"/>';
+  else if (c <= 57) b = up(-4) + '<path d="M12 23l-1 3M17 23l-1 3M22 23l-1 3" stroke="#3b82c4" stroke-width="1.6" stroke-linecap="round"/>';
+  else if (c <= 67 || (c >= 80 && c <= 82)) b = up(-4) + '<path d="M11 24l-1.5 5M16 24l-1.5 5M21 24l-1.5 5" stroke="#3b82c4" stroke-width="2.2" stroke-linecap="round"/>';
+  else if (c <= 77 || c === 85 || c === 86) b = up(-4) + '<g fill="#7fb7e6"><circle cx="11" cy="25" r="1.8"/><circle cx="16" cy="28" r="1.8"/><circle cx="21" cy="25" r="1.8"/></g>';
+  else b = up(-5) + '<path d="M17 20l-5 7h4l-1 5 6-8h-4z" fill="#f5b301"/>';
+  return '<svg class="' + cls + '" viewBox="0 0 32 32" aria-hidden="true">' + b + '</svg>';
+}
+const fmt = (v, d=0) => v==null ? '–' : v.toFixed(d).replace('.', ',');
+const day = s => new Date(s + 'T12:00:00').toLocaleDateString('de-DE', {weekday:'short', day:'numeric', month:'numeric'});
+
+async function load() {
+  $('status').hidden = false; $('status').className = 'note'; $('status').textContent = 'Lade Daten …';
+  $('place').textContent = place.name;
+  $('wo').href = 'https://www.wetteronline.de/suche?q=' + encodeURIComponent(place.name.split(',')[0]);
+  const url = 'https://api.open-meteo.com/v1/forecast?latitude=' + place.lat + '&longitude=' + place.lon +
+    '&hourly=temperature_2m,precipitation,wind_speed_10m,weather_code,cloud_cover' +
+    '&daily=weather_code,temperature_2m_max,temperature_2m_min,precipitation_sum' +
+    '&models=icon_seamless,gfs_seamless&timezone=auto&forecast_days=7&wind_speed_unit=kmh';
+  try {
+    const r = await fetch(url);
+    if (!r.ok) throw new Error('HTTP ' + r.status);
+    data = await r.json();
+    $('status').hidden = true; $('app').hidden = false;
+    render(); loadAlerts();
+  } catch (e) {
+    $('app').hidden = true; $('status').hidden = false; $('status').className = 'err';
+    $('status').textContent = 'Daten konnten nicht geladen werden. Prüfe deine Internetverbindung und öffne die Datei direkt im Browser.';
+  }
+}
+
+let alerts = [], alertsOk = false, alertsDone = false;
+const SEV = {Minor:['#f2d600','Wetterwarnung'], Moderate:['#f28c00','Markante Warnung'], Severe:['#d62020','Unwetterwarnung'], Extreme:['#8e1b8e','Extreme Unwetterwarnung']};
+async function loadAlerts() {
+  alerts = []; alertsOk = false; alertsDone = false;
+  try {
+    const r = await fetch('https://api.brightsky.dev/alerts?lat=' + place.lat + '&lon=' + place.lon);
+    const j = await r.json();
+    alerts = (j.alerts || []).filter(a => a.onset && a.expires);
+    alertsOk = true;
+  } catch (e) {}
+  alertsDone = true;
+  renderChart(); renderWarn();
+}
+function renderWarn() {
+  const box = $('warn'); box.textContent = '';
+  const t0 = Date.parse(data.hourly.time[nowIndex()] + 'Z') - data.utc_offset_seconds * 1000, t1 = t0 + 48 * 3600000;
+  const list = alerts.filter(a => Date.parse(a.expires) > t0 && Date.parse(a.onset) < t1);
+  const p = document.createElement('p'); p.className = 'note';
+  if (!alertsDone) p.textContent = 'Lade DWD-Warnungen …';
+  else if (!alertsOk) p.textContent = 'DWD-Warnungen konnten nicht geladen werden. Sie gibt es nur für Orte in Deutschland.';
+  else if (!list.length) p.textContent = 'Keine DWD-Warnungen für diesen Ort in den nächsten 48 Stunden.';
+  else p.textContent = 'DWD-Warnungen, im Diagramm als farbige Bänder markiert:';
+  box.appendChild(p);
+  const f = d => new Date(d).toLocaleString('de-DE', {weekday:'short', hour:'2-digit', minute:'2-digit'});
+  list.forEach(a => {
+    const row = document.createElement('div'); row.className = 'w';
+    const i = document.createElement('i'); i.style.background = (SEV[a.severity] || SEV.Minor)[0];
+    const t = document.createElement('span');
+    t.textContent = (a.event_de || a.event || 'Warnung') + ', ' + f(a.onset) + ' bis ' + f(a.expires) + ' Uhr';
+    row.append(i, t); box.appendChild(row);
+  });
+}
+function render() { renderNow(); renderTabs(); renderChart(); renderDays(); renderWarn(); radarPlace(); }
+
+function nowIndex() {
+  const t = new Date(Date.now() + data.utc_offset_seconds * 1000).toISOString().slice(0, 13);
+  const i = data.hourly.time.findIndex(x => x.startsWith(t));
+  return i < 0 ? 0 : i;
+}
+
+function renderNow() {
+  const i = nowIndex(), h = data.hourly, box = $('now');
+  box.textContent = '';
+  const temps = [];
+  MODELS.forEach(m => {
+    const t = h['temperature_2m_' + m.k][i], w = h['wind_speed_10m_' + m.k][i], p = h['precipitation_' + m.k][i], c = h['weather_code_' + m.k][i];
+    temps.push(t);
+    const d = document.createElement('div'); d.className = 'src ' + m.c;
+    d.innerHTML = '<b></b><div class="big"></div><div class="sub"></div>';
+    const big0 = d.querySelector('.big');
+    d.querySelector('b').textContent = m.n;
+    big0.innerHTML = icon(c, 'nowico'); big0.append(fmt(t, 1) + ' °C');
+    d.querySelector('.sub').textContent = WMO(c) + ', Wind ' + fmt(w) + ' km/h, ' + fmt(p, 1) + ' mm/h';
+    box.appendChild(d);
+  });
+  const diff = Math.abs(temps[0] - temps[1]);
+  const sp = $('spread'); sp.textContent = '';
+  if (isNaN(diff)) return;
+  sp.append('Unterschied der Modelle: ');
+  const s = document.createElement(diff >= 3 ? 'strong' : 'span');
+  s.textContent = fmt(diff, 1) + ' °C';
+  sp.append(s, diff >= 3 ? ' – die Modelle sind uneinig.' : ' – die Modelle sind sich weitgehend einig.');
+}
+
+function renderTabs() {
+  const t = $('tabs'); t.textContent = '';
+  Object.entries(METRICS).forEach(([k, m]) => {
+    const b = document.createElement('button'); b.type = 'button';
+    b.textContent = m.label; if (k === metric) b.className = 'on';
+    b.onclick = () => { metric = k; renderTabs(); renderChart(); };
+    t.appendChild(b);
+  });
+}
+
+function renderChart() {
+  const i0 = nowIndex(), N = 48, W = 640, H = 260, L = 40, R = 10, T = 12, B = 28;
+  const series = MODELS.map(m => data.hourly[metric + '_' + m.k].slice(i0, i0 + N));
+  const all = series.flat().filter(v => v != null);
+  let lo = Math.min(...all), hi = Math.max(...all);
+  if (metric !== 'temperature_2m') lo = 0;
+  if (hi - lo < 1) hi = lo + 1;
+  const pad = (hi - lo) * 0.08; hi += pad; if (metric === 'cloud_cover') hi = 100; if (metric === 'temperature_2m') lo -= pad;
+  const x = i => L + i * (W - L - R) / (N - 1), y = v => T + (hi - v) * (H - T - B) / (hi - lo);
+  const svg = $('chart'); const ns = 'http://www.w3.org/2000/svg';
+  svg.textContent = '';
+  const tz0 = Date.parse(data.hourly.time[i0] + 'Z') - data.utc_offset_seconds * 1000;
+  alerts.forEach(a => {
+    const f0 = Math.max(0, (Date.parse(a.onset) - tz0) / 3600000), f1 = Math.min(N - 1, (Date.parse(a.expires) - tz0) / 3600000);
+    if (f1 <= f0) return;
+    const r = document.createElementNS(ns, 'rect');
+    r.setAttribute('x', x(f0)); r.setAttribute('y', T); r.setAttribute('width', x(f1) - x(f0)); r.setAttribute('height', H - T - B);
+    r.setAttribute('fill', (SEV[a.severity] || SEV.Minor)[0]); r.setAttribute('opacity', 0.22);
+    svg.appendChild(r);
+  });
+  const add = (tag, attrs, text) => { const e = document.createElementNS(ns, tag); for (const k in attrs) e.setAttribute(k, attrs[k]); if (text != null) e.textContent = text; svg.appendChild(e); return e; };
+  for (let g = 0; g <= 4; g++) {
+    const v = lo + (hi - lo) * g / 4, yy = y(v);
+    add('line', {x1:L, x2:W - R, y1:yy, y2:yy, stroke:'var(--line)'});
+    add('text', {x:L - 6, y:yy + 4, 'text-anchor':'end', 'font-size':12, fill:'var(--mute)'}, fmt(v, metric === 'precipitation' ? 1 : 0));
+  }
+  const times = data.hourly.time.slice(i0, i0 + N);
+  for (let i = 0; i < N; i += 6) {
+    const d = new Date(times[i]);
+    const lab = (d.getHours() === 0 ? d.toLocaleDateString('de-DE', {weekday:'short'}) + ' ' : '') + String(d.getHours()).padStart(2, '0') + ' Uhr';
+    add('text', {x:x(i), y:H - 8, 'text-anchor':'middle', 'font-size':12, fill:'var(--mute)'}, lab);
+  }
+  add('text', {x:L, y:10, 'font-size':12, fill:'var(--mute)'}, METRICS[metric].unit);
+  series.forEach((s, mi) => {
+    const pts = s.map((v, i) => v == null ? null : x(i).toFixed(1) + ',' + y(v).toFixed(1)).filter(Boolean).join(' ');
+    add('polyline', {points:pts, fill:'none', stroke:'var(--' + MODELS[mi].c + ')', 'stroke-width':2.5, 'stroke-linejoin':'round'});
+  });
+}
+
+function renderDays() {
+  const d = data.daily, t = $('days');
+  let html = '<tr><th>Tag</th><th class="d">DWD max/min</th><th class="g">GFS max/min</th><th>Regen DWD</th><th>Regen GFS</th></tr>';
+  d.time.forEach((s, i) => {
+    const a = d['temperature_2m_max_icon_seamless'][i], b = d['temperature_2m_max_gfs_seamless'][i];
+    const cls = Math.abs(a - b) >= 3 ? ' class="diff"' : '';
+    html += '<tr><td></td>' +
+      '<td>' + icon(d['weather_code_icon_seamless'][i], 'ico') + fmt(a) + '° / ' + fmt(d['temperature_2m_min_icon_seamless'][i]) + '°</td>' +
+      '<td' + cls + '>' + icon(d['weather_code_gfs_seamless'][i], 'ico') + fmt(b) + '° / ' + fmt(d['temperature_2m_min_gfs_seamless'][i]) + '°</td>' +
+      '<td>' + fmt(d['precipitation_sum_icon_seamless'][i], 1) + ' mm</td>' +
+      '<td>' + fmt(d['precipitation_sum_gfs_seamless'][i], 1) + ' mm</td></tr>';
+  });
+  t.innerHTML = html;
+  [...t.querySelectorAll('tr')].slice(1).forEach((tr, i) => tr.firstChild.textContent = day(d.time[i]));
+}
+
+async function search(q) {
+  const box = $('res'); box.textContent = '';
+  try {
+    const r = await fetch('https://geocoding-api.open-meteo.com/v1/search?count=5&language=de&name=' + encodeURIComponent(q));
+    const j = await r.json();
+    if (!j.results) { box.textContent = 'Kein Ort gefunden. Versuche eine andere Schreibweise.'; return; }
+    if (j.results.length === 1) { choose(j.results[0]); return; }
+    j.results.forEach(p => {
+      const b = document.createElement('button'); b.type = 'button';
+      b.textContent = [p.name, p.admin1, p.country].filter(Boolean).join(', ');
+      b.onclick = () => choose(p);
+      box.appendChild(b);
+    });
+  } catch (e) { box.textContent = 'Die Ortssuche ist fehlgeschlagen. Prüfe deine Verbindung.'; }
+}
+
+function choose(p) {
+  place = {name: [p.name, p.admin1].filter(Boolean).join(', '), lat: p.latitude, lon: p.longitude};
+  try { localStorage.setItem('wetter-ort', JSON.stringify(place)); } catch(e) {}
+  $('res').textContent = ''; $('q').value = '';
+  load();
+}
+
+$('f').addEventListener('submit', e => { e.preventDefault(); const q = $('q').value.trim(); if (q) search(q); });
+$('geo').addEventListener('click', () => {
+  if (!navigator.geolocation) { $('res').textContent = 'Dein Browser unterstützt keine Standortabfrage.'; return; }
+  navigator.geolocation.getCurrentPosition(
+    p => { place = {name:'Mein Standort', lat:p.coords.latitude, lon:p.coords.longitude}; try { localStorage.setItem('wetter-ort', JSON.stringify(place)); } catch(e) {} load(); },
+    () => { $('res').textContent = 'Standort nicht verfügbar. Suche stattdessen einen Ort.'; }
+  );
+});
+/* DWD-Radar und Modellkarten */
+const WMS = 'https://maps.dwd.de/geoserver/dwd/wms';
+const RMODES = {
+  radar: {label:'Radar', layer:'Niederschlagsradar', op:0.8, note:'Gemessener Niederschlag der letzten 2 Stunden und Nowcast der nächsten 2 Stunden. Das Radar deckt Deutschland und die Nachbarregionen ab. Bleibt die Karte leer, fällt gerade kein Niederschlag.'},
+  prec:  {label:'Niederschlag 24 h', layer:'Icon_reg025_fd_sl_TOTPREC06H', alt:/TOTPREC06H/, op:0.9, note:'Niederschlag aus den ICON-Modellen des DWD, bis 24 Stunden voraus.'},
+  cloud: {label:'Bewölkung 24 h', layer:'Icon_wawforgl_reg025_fd_sl_CLCT', alt:/CLCT/, op:0.9, note:'Gesamtbedeckung aus dem Modell ICON, bis 24 Stunden voraus.'}
+};
+let rmode = 'radar', map, marker, rframes = [], rlayers = [], ridx = 0, rtimer = null, playing = true, rtoken = 0;
+const HOUR = 3600000;
+
+function expandTimes(txt, lo, hi) {
+  const out = [];
+  txt.split(',').forEach(part => {
+    const a = part.trim().split('/');
+    if (a.length === 1) { const t = Date.parse(a[0]); if (t >= lo && t <= hi) out.push(t); return; }
+    const m = (a[2] || '').match(/^P(?:(\d+)D)?T?(?:(\d+)H)?(?:(\d+)M)?$/);
+    if (!m) return;
+    const step = ((+m[1] || 0) * 1440 + (+m[2] || 0) * 60 + (+m[3] || 0)) * 60000;
+    const s = Date.parse(a[0]), e = Date.parse(a[1]);
+    if (!step || isNaN(s) || isNaN(e)) return;
+    let t = s < lo ? s + Math.ceil((lo - s) / step) * step : s;
+    for (let n = 0; t <= Math.min(e, hi) && n < 2000; n++, t += step) out.push(t);
+  });
+  return out.sort((x, y) => x - y);
+}
+let capsDoc = null;
+async function getCaps() {
+  if (capsDoc !== null) return capsDoc;
+  try {
+    const r = await fetch(WMS + '?service=WMS&version=1.3.0&request=GetCapabilities');
+    capsDoc = new DOMParser().parseFromString(await r.text(), 'text/xml');
+    if (capsDoc.getElementsByTagName('parsererror').length) capsDoc = false;
+  } catch (e) { capsDoc = false; }
+  return capsDoc;
+}
+function findLayer(doc, test) {
+  for (const l of doc.getElementsByTagName('Layer')) {
+    const n = [...l.children].find(c => c.localName === 'Name');
+    if (!n) continue;
+    const name = n.textContent.trim().replace(/^dwd:/, '');
+    if (!test(name)) continue;
+    const d = [...l.children].find(c => c.localName === 'Dimension' && c.getAttribute('name') === 'time');
+    return {name, dim: d ? d.textContent.trim() : null};
+  }
+  return null;
+}
+function pickFinest(doc, lo, hi) {   // feinster ICON-Niederschlagslayer, der 24 h voraus reicht
+  let best = null;
+  for (const l of doc.getElementsByTagName('Layer')) {
+    const n = [...l.children].find(c => c.localName === 'Name'); if (!n) continue;
+    const name = n.textContent.trim().replace(/^dwd:/, '');
+    if (!/^icon/i.test(name) || !/TOT_?PREC/i.test(name) || /PROB|EPS|SNOW|GRAU|(^|[_-])FP/i.test(name)) continue;
+    const d = [...l.children].find(c => c.localName === 'Dimension' && c.getAttribute('name') === 'time'); if (!d) continue;
+    const dim = d.textContent.trim(), t = expandTimes(dim, lo, hi);
+    if (t.length < 2 || t[t.length - 1] < Date.now() + 20 * HOUR) continue;
+    const step = t[1] - t[0];
+    if (!best || step < best.step || (step === best.step && /d2/i.test(name) && !/d2/i.test(best.name))) best = {name, dim, step};
+  }
+  return best;
+}
+function lastEnd(txt) {
+  let e = 0;
+  txt.split(',').forEach(p => { const a = p.trim().split('/'); const t = Date.parse(a[a.length === 3 ? 1 : 0]); if (t > e) e = t; });
+  return e;
+}
+async function frameTimes(mode) {
+  const m = RMODES[mode], now = Date.now();
+  const lo = mode === 'radar' ? now - 2 * HOUR : now - 3 * HOUR, hi = mode === 'radar' ? now + 2.5 * HOUR : now + 24 * HOUR;
+  let layer = m.layer, times = [], missing = false, step = 0;
+  const doc = await getCaps();
+  if (doc) {
+    const f = (mode === 'prec' && pickFinest(doc, lo, hi)) || findLayer(doc, n => n === m.layer) || (m.alt && findLayer(doc, n => m.alt.test(n)));
+    if (!f) missing = true;
+    else {
+      layer = f.name;
+      if (f.dim) {
+        times = expandTimes(f.dim, lo, hi);
+        if (!times.length) { const e = lastEnd(f.dim); if (e) times = expandTimes(f.dim, e - 3 * HOUR, e); }
+      }
+    }
+  } else {   // Capabilities nicht lesbar: festes Zeitraster
+    if (mode === 'radar') { const base = Math.floor((now - 10 * 60000) / 300000) * 300000; for (let t = base - 2 * HOUR; t <= base; t += 300000) times.push(t); }
+    else { const base = Math.floor(lo / (3 * HOUR)) * 3 * HOUR; for (let t = base; t <= hi; t += 3 * HOUR) times.push(t); }
+  }
+  if (times.length > 1) {
+    const st = times[1] - times[0], target = mode === 'radar' ? 300000 : mode === 'prec' ? 900000 : 3 * HOUR, k = Math.max(1, Math.round(target / st));
+    times = times.filter((t, i) => i % k === 0);
+    step = (times.length > 1 ? times[1] - times[0] : st);
+  }
+  return {times, layer, missing, step};
+}
+function radarShow(i) {
+  ridx = i;
+  ensureLayer(i);
+  rlayers.forEach((l, k) => l && l.setOpacity(k === i ? RMODES[rmode].op : 0));
+  $('rslider').value = i;
+  const t = rframes[i], d = new Date(t);
+  $('rtime').textContent = d.toLocaleString('de-DE', {weekday:'short', hour:'2-digit', minute:'2-digit'}) + ' Uhr' + (t > Date.now() + 5 * 60000 ? ' (Prognose)' : '');
+}
+function radarPlay(on) {
+  playing = on; $('rplay').textContent = on ? 'Pause' : 'Abspielen';
+  clearInterval(rtimer);
+  if (on && rframes.length > 1) rtimer = setInterval(() => radarShow((ridx + 1) % rframes.length), rmode === 'radar' ? 250 : rmode === 'prec' ? 300 : 900);
+}
+function radarTabs() {
+  const t = $('rtabs'); t.textContent = '';
+  Object.entries(RMODES).forEach(([k, m]) => {
+    const b = document.createElement('button'); b.type = 'button'; b.textContent = m.label; if (k === rmode) b.className = 'on';
+    b.onclick = () => { rmode = k; radarTabs(); radarMode(); };
+    t.appendChild(b);
+  });
+}
+let rcur = null;
+function ensureLayer(i) {
+  if (!rcur || rlayers[i]) return;
+  rlayers[i] = makeLayer(rcur.layer, rframes[i], rcur.tally);
+}
+function makeLayer(layer, time, tally) {
+  const o = {layers:'dwd:' + layer, format:'image/png', transparent:true, version:'1.3.0', opacity:0, zIndex:5, maxZoom:13, detectRetina:true};
+  if (time) o.time = new Date(time).toISOString().replace('.000Z', 'Z');
+  const l = L.tileLayer.wms(WMS, o).addTo(map);
+  l.on('tileload', () => tally.ok++); l.on('tileerror', () => tally.bad++);
+  return l;
+}
+async function radarMode() {
+  const tok = ++rtoken;
+  radarPlay(false);
+  rlayers.forEach(l => l && map.removeLayer(l)); rlayers = []; rframes = []; rcur = null;
+  $('rmsg').className = 'note'; $('rmsg').textContent = 'Lade Karte …'; $('rtime').textContent = '–';
+  const {times, layer, missing, step} = await frameTimes(rmode);
+  if (tok !== rtoken) return;
+  if (missing || !times.length) {
+    $('rmsg').className = 'err';
+    $('rmsg').textContent = missing ? 'Der DWD bietet diese Karte gerade nicht an.' : 'Der DWD liefert für diese Karte gerade keine Zeitpunkte.';
+    return;
+  }
+  const tally = {ok:0, bad:0};
+  rframes = times;
+  rlayers = new Array(times.length).fill(null);
+  rcur = {layer, tally};
+  $('rslider').max = Math.max(0, times.length - 1);
+  const now = Date.now(); let start = 0; times.forEach((t, i) => { if (t <= now + 5 * 60000) start = i; });
+  radarShow(start); radarPlay(true);
+  let n = 0;                                   // Bilder nacheinander vorladen
+  const pre = () => { if (tok !== rtoken || n >= times.length) return; ensureLayer(n++); setTimeout(pre, 150); };
+  pre();
+  $('rmsg').textContent = RMODES[rmode].note + (rmode === 'prec' ? ' Genutzt wird die Ebene ' + layer + ', ein Bild alle ' + Math.round(step / 60000) + ' Minuten.' : '');
+  setTimeout(() => {                      // Zeitangaben abgelehnt: aktuellen Stand ohne Zeit laden
+    if (tok !== rtoken || tally.ok > 0 || tally.bad === 0) return;
+    radarPlay(false); rcur = null;
+    rlayers.forEach(l => l && map.removeLayer(l));
+    rframes = [Date.now()]; rlayers = [makeLayer(layer, null, {ok:0, bad:0})];
+    $('rslider').max = 0; radarShow(0);
+    $('rtime').textContent = 'aktuell';
+    $('rmsg').className = 'err';
+    $('rmsg').textContent = 'Der DWD hat die Zeitpunkte nicht angenommen. Gezeigt wird nur der aktuelle Stand ohne Animation.';
+  }, 7000);
+}
+async function radarPlace() {
+  if (!window.L) { $('rmsg').className = 'err'; $('rmsg').textContent = 'Die Karte konnte nicht geladen werden.'; return; }
+  if (!map) {
+    map = L.map('map', {minZoom:4, maxZoom:12}).setView([place.lat, place.lon], 8);
+    L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', {maxZoom:12, attribution:'© OpenStreetMap'}).addTo(map);
+    marker = L.circleMarker([place.lat, place.lon], {radius:7, color:'#fff', weight:2, fillColor:'#1c4f8f', fillOpacity:1}).addTo(map);
+    $('rplay').onclick = () => radarPlay(!playing);
+    $('rslider').oninput = e => { radarPlay(false); radarShow(+e.target.value); };
+    radarTabs(); radarMode();
+  } else {
+    map.setView([place.lat, place.lon], 8); marker.setLatLng([place.lat, place.lon]);
+  }
+  setTimeout(() => map.invalidateSize(), 100);
+}
+if ('serviceWorker' in navigator && location.protocol.indexOf('http') === 0) navigator.serviceWorker.register('sw.js').catch(() => {});
+load();
+</script>
+</body>
+</html>
